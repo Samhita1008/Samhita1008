@@ -21,7 +21,7 @@ I'm a freelance AI automation engineer and the founder of **Edit Theory**. I bui
 Most automation work is invisible. A workflow hums in the background and only its owner ever sees it. I try to build the ones that have a front door, and to be upfront about which parts are live and which are simulated.
 
 <div align="center">
-<img src="./assets/build-log.svg" alt="Eight systems built, with honest status labels" width="100%" />
+<img src="./assets/build-log.svg" alt="Nine systems built, with honest status labels" width="100%" />
 </div>
 
 ## Start here
@@ -34,7 +34,7 @@ A customer-facing booking assistant for local businesses. Pick a category, searc
 Runs the complaint-to-resolution loop for an apartment society over Telegram. The AI drafts, the secretary approves everything that leaves the building.
 
 **[edit-theory-agents](https://github.com/Samhita1008/edit-theory-agents)**  
-The full set of eight n8n agents, each with a pipeline, a stack and engineering notes. Six publish their workflow JSON so you can import and run them. For lead follow-up and outreach, start with [AI Outreach](https://github.com/Samhita1008/edit-theory-agents/tree/main/2-ai-outreach) and [Restaurant Outreach](https://github.com/Samhita1008/edit-theory-agents/tree/main/4-restaurant-outreach).
+The full set of nine n8n agents, each with a pipeline, a stack and engineering notes. Six publish their workflow JSON so you can import and run them. For lead follow-up and outreach, start with [AI Outreach](https://github.com/Samhita1008/edit-theory-agents/tree/main/2-ai-outreach) and [Restaurant Outreach](https://github.com/Samhita1008/edit-theory-agents/tree/main/4-restaurant-outreach).
 
 **[edittheory-portfolio](https://github.com/Samhita1008/edittheory-portfolio)**  
 The source of my [portfolio site](https://edittheory-portfolio.vercel.app/): a scroll-driven case-study site that opens by zooming into the letter T of the logo.
@@ -66,6 +66,7 @@ Eleven concept websites for local brands, built as working demos.
 ## Now
 
 - Looking for pilot clients for lead follow-up and booking automation
+- Taking the Enquiry Assistant, an instant-reply and booking agent, from a Telegram demo to WhatsApp
 - Taking Concierge from demo to a real restaurant partner
 - Finding a real society secretary to pilot the RWA agent
 - Exploring packaging the Restaurant Outreach system as a product
