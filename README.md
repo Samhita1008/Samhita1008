@@ -10,15 +10,17 @@
 
 </div>
 
-## Hi, I'm Samhita
+## About me
 
 <img src="./assets/samhita.png" alt="Samhita" width="110" align="right" />
 
-I'm a freelance AI automation engineer and the founder of **Edit Theory**. I build n8n + LLM systems that capture enquiries, follow up automatically and book customers for service businesses, with a person approving everything that goes out under your name. I write down what broke while building them. Open to remote projects.
+I'm **Samhita**, a freelance AI automation engineer and the founder of **Edit Theory**, based in Chennai.
 
-[Resume (PDF)](./Samhita_Tavutu_Resume.pdf) · [Email me](mailto:samhitatavutu@gmail.com)
+I build systems that help service businesses stop losing enquiries: fast first replies, follow-ups and bookings, using n8n and LLMs. AI voice call-back is available as a pilot add-on. Your team stays in control of the decisions that matter.
 
-Most automation work is invisible. A workflow hums in the background and only its owner ever sees it. I try to build the ones that have a front door, and to be upfront about which parts are live and which are simulated.
+I test on sample data before anything goes live, and I label clearly what is a demo and what is not. Open to pilot projects and remote work.
+
+[Portfolio](https://edittheory-portfolio.vercel.app/) · [Resume](./Samhita_Tavutu_Resume.pdf) · [Email me](mailto:samhitatavutu@gmail.com)
 
 <div align="center">
 <img src="./assets/build-log.svg" alt="Nine systems built, with honest status labels" width="100%" />
