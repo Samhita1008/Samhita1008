@@ -20,13 +20,22 @@ I design automations for healthcare, wellness, education and real estate busines
 
 ## Selected work
 
-| Project | What it shows |
+Follow-ups, bookings, lead generation, outreach, complaint handling and more. A few things I have built:
+
+| Build | What it does |
 |---|---|
-| [Enquiry Assistant](https://github.com/Samhita1008/edit-theory-agents/tree/main/9-enquiry-assistant) | WhatsApp replies and call booking, tested on sample data |
-| [Edit Theory Concierge](https://github.com/Samhita1008/edit-theory-concierge) | Search, book and track, in demo mode. [Live demo](https://edit-theory-concierge-s6ra.vercel.app) |
-| [RWA Complaint and Vendor Coordination](https://github.com/Samhita1008/rwa-complaint-agent) | Complaint to resolution for apartment societies, with approval built in |
-| [Automation library](https://github.com/Samhita1008/edit-theory-agents) | Nine n8n builds with engineering notes |
-| [Website concepts](https://github.com/Samhita1008/websites-portfolio) | Design demos for local businesses |
+| [Enquiry Assistant](https://github.com/Samhita1008/edit-theory-agents/tree/main/9-enquiry-assistant) | Instant WhatsApp replies and call booking |
+| [Follow-up and Outreach](https://github.com/Samhita1008/edit-theory-agents/tree/main/2-ai-outreach) | Sends personalised emails, follows up on schedule and tracks replies |
+| [Lead Discovery](https://github.com/Samhita1008/edit-theory-agents/tree/main/3-lead-scraper) | Finds and scores leads, then drafts the outreach |
+| [Website Audit Outreach](https://github.com/Samhita1008/edit-theory-agents/tree/main/4-restaurant-outreach) | Reviews a restaurant's website and writes a pitch from what it finds |
+| [Booking Concierge](https://github.com/Samhita1008/edit-theory-concierge) | Search, book and track in one flow. [Live demo](https://edit-theory-concierge-s6ra.vercel.app) |
+| [Complaint and Vendor Coordination](https://github.com/Samhita1008/rwa-complaint-agent) | Logs complaints, drafts vendor messages and tracks resolution |
+| [Contract Redlining](https://github.com/Samhita1008/edit-theory-agents/tree/main/8-contract-redlining-agent) | Reviews contract clauses and suggests edits |
+| [Email Digest](https://github.com/Samhita1008/edit-theory-agents/tree/main/5-email-digest) | Sorts the inbox by urgency into one morning summary |
+| [Content Repurposing](https://github.com/Samhita1008/edit-theory-agents/tree/main/1-content-repurposing) | Turns one video into ten content pieces |
+| [Website Concepts](https://github.com/Samhita1008/websites-portfolio) | Design demos for local businesses |
+
+Demo and test status is noted on each project page.
 
 ## How I work
 
