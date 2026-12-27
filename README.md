@@ -10,13 +10,20 @@ I design automations for healthcare, wellness, education and real estate busines
 
 ## What I build
 
-| Service | What it does |
+Complete systems that take work off your team, from the first message to the final follow-up.
+
+| Area | Includes |
 |---|---|
-| **WhatsApp enquiry assistant** | Replies from your approved information and follows up |
-| **AI voice calling** (pilot) | Calls, answers and calls back in a natural, human-like voice |
-| **Calendar booking** | Offers times, books the slot and sends reminders |
-| **Team handover** | Passes the conversation to a person when needed |
-| **Custom automation** | Built around how your business already works |
+| **Conversations** | WhatsApp assistant, instant replies, answers from your approved information |
+| **Voice** (pilot) | AI calling, answering and call-backs in a natural, human-like voice |
+| **Bookings** | Calendar booking, confirmations, reminders and rescheduling |
+| **Follow-ups** | Timed sequences, reply tracking and alerts for warm leads |
+| **Growth** | Lead discovery, qualification, personalised outreach and content repurposing |
+| **Operations** | Complaint tracking, vendor coordination, notices and inbox summaries |
+| **Documents** | Contract review and draft quotations, approved by a person |
+| **Web** | Websites, landing pages, enquiry forms and booking apps |
+
+**And more.** If your process is repetitive, I would be glad to look at automating it.
 
 ## Selected work
 
